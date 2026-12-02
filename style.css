@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #081526, #123b58, #176b87);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.weather-app {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #b8d9e8;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 15px 24px;
+    border: none;
+    border-radius: 12px;
+    background: #00c6a7;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00a98e;
+}
+
+#message {
+    min-height: 25px;
+    margin-bottom: 12px;
+    color: #b8e9ff;
+}
+
+.weather-card {
+    padding: 35px 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+#cityName {
+    font-size: 28px;
+}
+
+#weatherIcon {
+    font-size: 65px;
+    margin: 20px 0 5px;
+}
+
+#temperature {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+#description {
+    color: #c7e8f5;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.detail {
+    background: rgba(255,255,255,0.1);
+    padding: 20px 8px;
+    border-radius: 15px;
+}
+
+.detail span {
+    font-size: 25px;
+}
+
+.detail h3 {
+    margin: 12px 0 5px;
+}
+
+.detail p {
+    font-size: 13px;
+    color: #c7e8f5;
+}
+
+@media (max-width: 480px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    #temperature {
+        font-size: 52px;
+    }
+}
